@@ -1,0 +1,14 @@
+C:\Users\johan\MiApp2\bin\Debug\net10.0\MiApp2.exe
+C:\Users\johan\MiApp2\bin\Debug\net10.0\MiApp2.deps.json
+C:\Users\johan\MiApp2\bin\Debug\net10.0\MiApp2.runtimeconfig.json
+C:\Users\johan\MiApp2\bin\Debug\net10.0\MiApp2.dll
+C:\Users\johan\MiApp2\bin\Debug\net10.0\MiApp2.pdb
+C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.AssemblyInfoInputs.cache
+C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.AssemblyInfo.cs
+C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.csproj.CoreCompileInputs.cache
+C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.dll
+C:\Users\johan\MiApp2\obj\Debug\net10.0\refint\MiApp2.dll
+C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.pdb
+C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.genruntimeconfig.cache
+C:\Users\johan\MiApp2\obj\Debug\net10.0\ref\MiApp2.dll
