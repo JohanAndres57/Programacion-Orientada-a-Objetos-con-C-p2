@@ -12,3 +12,4 @@ C:\Users\johan\MiApp2\obj\Debug\net10.0\refint\MiApp2.dll
 C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.pdb
 C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.genruntimeconfig.cache
 C:\Users\johan\MiApp2\obj\Debug\net10.0\ref\MiApp2.dll
+C:\Users\johan\MiApp2\obj\Debug\net10.0\MiApp2.sourcelink.json
